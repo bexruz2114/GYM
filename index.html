@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>PulseFit — Fitness & Gym</title>
+  <meta name="description" content="PulseFit — Modern gym: classes, trainers, schedule, pricing and online signup." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app" class="theme-dark">
+    <!-- TOPBAR -->
+    <div class="topbar">
+      <div class="container topbar-inner">
+        <div>Open: Mon–Sun • 06:00 — 23:00</div>
+        <div>Call: <a href="tel:+998901234567">+998 90 123 45 67</a></div>
+      </div>
+    </div>
+
+    <!-- NAV -->
+    <header class="nav" id="nav">
+      <div class="container nav-inner">
+        <a class="brand" href="#">Pulse<span>Fit</span></a>
+        <nav class="main-nav" id="main-nav" aria-label="Asosiy menyu">
+          <ul>
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#programs">Programs</a></li>
+            <li><a href="#trainers">Trainers</a></li>
+            <li><a href="#schedule">Schedule</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#testimonials">Reviews</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="nav-actions">
+          <button id="theme-toggle" class="icon-btn" title="O'zgartirish">🎨</button>
+          <button id="join-cta" class="btn btn-primary" onclick="scrollToSection('pricing')">Join Now</button>
+          <button id="nav-toggle" class="nav-toggle" aria-label="Toggle menu">☰</button>
+        </div>
+      </div>
+    </header>
+
+    <!-- HERO (video background) -->
+    <section id="hero" class="hero">
+      <video id="hero-video" class="hero-video" autoplay muted loop playsinline poster="https://picsum.photos/1600/900?blur=2">
+        <source src="https://cdn.coverr.co/videos/coverr-man-training-in-gym-1573?height=720" type="video/mp4">
+        <!-- Fallback image shown via poster -->
+      </video>
+      <div class="hero-overlay">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <h1>Push harder. <span>Be stronger.</span></h1>
+            <p class="lead">Personal training, group classes and nutrition plans — everything you need to reach your goals.</p>
+            <div class="hero-cta">
+              <a href="#programs" class="btn btn-outline">Explore Programs</a>
+              <a href="#reservation" class="btn btn-primary" onclick="scrollToSection('reservation')">Book a Free Trial</a>
+            </div>
+            <ul class="hero-stats">
+              <li><strong>500+</strong> Members</li>
+              <li><strong>40+</strong> Classes / week</li>
+              <li><strong>30</strong> Professional trainers</li>
+            </ul>
+          </div>
+          <div class="hero-media">
+            <img src="https://images.pexels.com/photos/1552249/pexels-photo-1552249.jpeg?auto=compress&cs=tinysrgb&w=800" alt="gym" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section about">
+      <div class="container">
+        <div class="split">
+          <div>
+            <h2>About PulseFit</h2>
+            <p>PulseFit is a modern training center offering strength, cardio, and wellness programs. Our certified trainers help you reach lasting results.</p>
+            <ul class="bullets">
+              <li>State-of-the-art equipment</li>
+              <li>Personalized programs</li>
+              <li>Nutrition & recovery support</li>
+            </ul>
+            <a href="#trainers" class="link">Meet our trainers →</a>
+          </div>
+          <div class="video-card">
+            <img src="https://images.pexels.com/photos/2294361/pexels-photo-2294361.jpeg?auto=compress&cs=tinysrgb&w=900" alt="about gym" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROGRAMS (filterable) -->
+    <section id="programs" class="section programs">
+      <div class="container">
+        <h2>Programs</h2>
+        <p class="muted">Choose a program that fits your goal — click a category to filter.</p>
+
+        <div class="program-controls">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="strength">Strength</button>
+          <button class="filter-btn" data-filter="cardio">Cardio</button>
+          <button class="filter-btn" data-filter="yoga">Yoga</button>
+          <button class="filter-btn" data-filter="crossfit">Crossfit</button>
+        </div>
+
+        <div class="program-grid" id="program-grid">
+          <!-- program card -->
+          <article class="program-card" data-category="strength">
+            <img src="https://images.pexels.com/photos/416778/pexels-photo-416778.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Strength Training">
+            <div class="program-body">
+              <h3>Strength Training</h3>
+              <p>Build muscle & improve power with structured lifting plans.</p>
+              <div class="tags"><span>4 weeks</span><span>Beginner — Pro</span></div>
+            </div>
+          </article>
+
+          <article class="program-card" data-category="cardio">
+            <img src="https://images.pexels.com/photos/3763871/pexels-photo-3763871.jpeg?auto=compress&cs=tinysrgb&w=800" alt="HIIT Cardio">
+            <div class="program-body">
+              <h3>HIIT Cardio</h3>
+              <p>High intensity interval training to burn fat and boost endurance.</p>
+              <div class="tags"><span>8 sessions</span><span>Intermediate</span></div>
+            </div>
+          </article>
+
+          <article class="program-card" data-category="yoga">
+            <img src="https://images.pexels.com/photos/4056723/pexels-photo-4056723.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Yoga">
+            <div class="program-body">
+              <h3>Vinyasa Yoga</h3>
+              <p>Mobility, balance and mindful movement for body & mind.</p>
+              <div class="tags"><span>Ongoing</span><span>All levels</span></div>
+            </div>
+          </article>
+
+          <article class="program-card" data-category="crossfit">
+            <img src="https://avatars.mds.yandex.net/i?id=d142be0c0ba09a5e42b35a11e4cf3c82_l-4876323-images-thumbs&n=13" alt="Crossfit">
+            <div class="program-body">
+              <h3>CrossFit</h3>
+              <p>Functional strength & conditioning for competitive athletes.</p>
+              <div class="tags"><span>Class based</span><span>Advanced</span></div>
+            </div>
+          </article>
+
+          <!-- duplicate more cards to make it big -->
+          <article class="program-card" data-category="cardio">
+            <img src="https://images.pexels.com/photos/3757957/pexels-photo-3757957.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Spin Class">
+            <div class="program-body">
+              <h3>Spin Class</h3>
+              <p>Indoor cycling sessions to improve stamina & lower body strength.</p>
+              <div class="tags"><span>45 min</span><span>All levels</span></div>
+            </div>
+          </article>
+
+          <article class="program-card" data-category="strength">
+            <img src="https://images.pexels.com/photos/1954524/pexels-photo-1954524.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Personal Training">
+            <div class="program-body">
+              <h3>Personal Training</h3>
+              <p>One-on-one coaching tailored to your goals and schedule.</p>
+              <div class="tags"><span>Flexible</span><span>Premium</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRAINERS -->
+    <section id="trainers" class="section trainers">
+      <div class="container">
+        <h2>Meet Our Trainers</h2>
+        <p class="muted">Certified professionals to guide and motivate you.</p>
+        <div class="trainer-grid">
+          <div class="trainer-card">
+            <img src="https://images.pexels.com/photos/2294361/pexels-photo-2294361.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Trainer 1">
+            <h4>Ali R.</h4>
+            <p>Head Coach — Strength & Conditioning</p>
+          </div>
+          <div class="trainer-card">
+            <img src="https://avatars.mds.yandex.net/i?id=b446cf89bbd250d65db8a01c7103ab2a5945b667-5911611-images-thumbs&n=13" alt="Trainer 2">
+            <h4>Sabina K.</h4>
+            <p>Yoga & Mobility Specialist</p>
+          </div>
+          <div class="trainer-card">
+            <img src="https://images.squarespace-cdn.com/content/v1/57b9b81946c3c47fea258dfd/1566223954550-6AGJQB3X3CT3AKDAWSR5/0Y5A5628.jpg" alt="Trainer 3">
+            <h4>Javlon M.</h4>
+            <p>CrossFit Coach</p>
+          </div>
+          <div class="trainer-card">
+            <img src="https://images.pexels.com/photos/774909/pexels-photo-774909.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Trainer 4">
+            <h4>Nilufar S.</h4>
+            <p>Nutrition & Wellness</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCHEDULE -->
+    <section id="schedule" class="section schedule">
+      <div class="container">
+        <h2>Weekly Schedule</h2>
+        <p class="muted">Group classes timetable — book a spot in the app or at reception.</p>
+        <div class="schedule-grid">
+          <div class="day">
+            <h4>Mon</h4>
+            <ul>
+              <li>07:00 — 08:00: Morning Yoga</li>
+              <li>12:00 — 13:00: HIIT</li>
+              <li>18:00 — 19:00: Strength</li>
+            </ul>
+          </div>
+          <div class="day">
+            <h4>Tue</h4>
+            <ul>
+              <li>07:00 — 08:00: Spin</li>
+              <li>12:00 — 13:00: Core</li>
+              <li>19:00 — 20:00: CrossFit</li>
+            </ul>
+          </div>
+          <div class="day">
+            <h4>Wed</h4>
+            <ul>
+              <li>07:00 — 08:00: Yoga</li>
+              <li>12:00 — 13:00: Strength</li>
+              <li>18:00 — 19:00: HIIT</li>
+            </ul>
+          </div>
+          <div class="day">
+            <h4>Thu</h4>
+            <ul>
+              <li>07:00 — 08:00: Spin</li>
+              <li>12:00 — 13:00: Mobility</li>
+              <li>19:00 — 20:00: Strength</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING -->
+    <section id="pricing" class="section pricing">
+      <div class="container">
+        <h2>Membership Plans</h2>
+        <div class="pricing-grid">
+          <div class="plan">
+            <h3>Basic</h3>
+            <div class="price">60,000 / month</div>
+            <ul>
+              <li>Gym access</li>
+              <li>Locker</li>
+              <li>Group classes</li>
+            </ul>
+            <button class="btn btn-outline" onclick="selectPlan('Basic')">Get Basic</button>
+          </div>
+          <div class="plan featured">
+            <h3>Pro</h3>
+            <div class="price">120,000 / month</div>
+            <ul>
+              <li>All Basic benefits</li>
+              <li>4 Personal training sessions</li>
+              <li>Nutrition plan</li>
+            </ul>
+            <button class="btn btn-primary" onclick="selectPlan('Pro')">Get Pro</button>
+          </div>
+          <div class="plan">
+            <h3>Elite</h3>
+            <div class="price">200,000 / month</div>
+            <ul>
+              <li>Unlimited PT</li>
+              <li>Priority booking</li>
+              <li>Free merchandise</li>
+            </ul>
+            <button class="btn btn-outline" onclick="selectPlan('Elite')">Get Elite</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section id="testimonials" class="section testimonials">
+      <div class="container">
+        <h2>What Members Say</h2>
+        <div class="testimonial-slider" id="testimonial-slider">
+          <div class="t-slide active">
+            <blockquote>"PulseFit changed my life — 12kg down and I feel amazing."</blockquote>
+            <cite>— M. Ismoilov</cite>
+          </div>
+          <div class="t-slide">
+            <blockquote>"Top trainers and friendly community. Highly recommend."</blockquote>
+            <cite>— A. Karimova</cite>
+          </div>
+          <div class="t-slide">
+            <blockquote>"Great equipment and flexible schedules."</blockquote>
+            <cite>— S. Umarov</cite>
+          </div>
+        </div>
+        <div class="t-controls">
+          <button id="prev-t">◀</button>
+          <button id="next-t">▶</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESERVATION / SIGNUP -->
+    <section id="reservation" class="section reservation">
+      <div class="container">
+        <h2>Book a Free Trial</h2>
+        <form id="reservation-form" class="form-grid">
+          <label>Full name<input type="text" name="name" required></label>
+          <label>Email<input type="email" name="email" required></label>
+          <label>Phone<input type="tel" name="phone" required></label>
+          <label>Preferred Program
+            <select name="program">
+              <option>Strength Training</option>
+              <option>HIIT Cardio</option>
+              <option>Vinyasa Yoga</option>
+              <option>CrossFit</option>
+            </select>
+          </label>
+          <label>Date<input type="date" name="date" required></label>
+          <label>Time<input type="time" name="time" required></label>
+          <div class="form-actions full">
+            <button type="submit" class="btn btn-primary">Request Trial</button>
+            <button type="reset" class="btn btn-outline">Reset</button>
+            <div id="res-status" class="muted" aria-live="polite"></div>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact">
+      <div class="container contact-grid">
+        <div>
+          <h2>Get in Touch</h2>
+          <p>123 Fitness Ave, Tashkent | hello@pulsefit.example | +998 90 123 45 67</p>
+          <div class="socials">
+            <a href="#" aria-label="Instagram">Instagram</a> •
+            <a href="#" aria-label="Facebook">Facebook</a> •
+            <a href="#" aria-label="YouTube">YouTube</a>
+          </div>
+        </div>
+        <div>
+          <h3>Find us</h3>
+          <div class="map">[Google Maps embed placeholder]</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div>
+          <h4>PulseFit</h4>
+          <p>© <span id="year"></span> PulseFit. All rights reserved.</p>
+        </div>
+        <div>
+          <h4>Hours</h4>
+          <p>Mon–Sun 06:00–23:00</p>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <p>hello@pulsefit.example</p>
+          <p>+998 90 123 45 67</p>
+        </div>
+        <div>
+          <h4>Subscribe</h4>
+          <form id="subscribe-form">
+            <input type="email" name="email" placeholder="Your email" required style="padding: 15px 15px; border: none;
+            border-radius: 20px; margin: 20px 0px;">
+            <button class="btn btn-primary" type="submit">Subscribe</button>
+          </form>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Ambient audio -->
+    <audio id="ambience" loop>
+      <source src="https://interactive-examples.mdn.mozilla.net/media/examples/t-rex-roar.mp3" type="audio/mpeg">
+    </audio>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
